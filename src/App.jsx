@@ -71,7 +71,7 @@ const App = () => {
           <Route 
           path="login" 
           element={
-            <GoogleOAuthProvider clientId='288469729735-1tcahrpk3hbcp3hbgq5290akpo4ruidb.apps.googleusercontent.com'>
+            <GoogleOAuthProvider clientId={import.meta.env.VITE_GOOGLE_CLIENT_ID}>
               <RedirectAuthenticatedUser>
                   <Login />
               </RedirectAuthenticatedUser>
@@ -81,7 +81,7 @@ const App = () => {
           <Route 
           path="signup"
           element={
-            <GoogleOAuthProvider clientId='288469729735-1tcahrpk3hbcp3hbgq5290akpo4ruidb.apps.googleusercontent.com'>
+            <GoogleOAuthProvider clientId={import.meta.env.VITE_GOOGLE_CLIENT_ID}>
                 <RedirectAuthenticatedUser>
                   <SignUp />
                 </RedirectAuthenticatedUser>

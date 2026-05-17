@@ -3,7 +3,7 @@ import axios from 'axios';
 import {io} from 'socket.io-client'
 import toast from 'react-hot-toast';
 
-const API_URL =  "https://hack-of-clans-backend.onrender.com/api/hackofclans" ; 
+const API_URL = import.meta.env.VITE_API_URL; 
 
 axios.defaults.withCredentials = true ;
 
@@ -274,7 +274,7 @@ export const useClanStore = create((set, get) => ({
 
     console.log("Connecting socket...");
 
-    const newSocket = io("https://hack-of-clans-backend.onrender.com", {
+    const newSocket = io(import.meta.env.VITE_BACKEND_URL, {
         withCredentials: true,
     });
 

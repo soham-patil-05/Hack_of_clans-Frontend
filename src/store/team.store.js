@@ -2,7 +2,7 @@ import { create } from 'zustand';
 import axios from 'axios';
 import toast from 'react-hot-toast';
 
-const API_URL = "https://hack-of-clans-backend.onrender.com/api/hackofclans" ;
+const API_URL = import.meta.env.VITE_API_URL;
 
 export const useTeamStore = create((set, get) => ({
   teams: [],
