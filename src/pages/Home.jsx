@@ -963,6 +963,42 @@ useGSAP(()=>{
             </div>
             <div className='flex flex-wrap justify-evenly mt-6'>
 
+              <div className='relative max-w-md w-full text-white p-2 pl-14 '>
+                <div className='absolute top-0 left-0 mt-10 bg-gray-700 rounded-2xl p-2 mr-4 soham'>
+                  <motion.div whileHover={{scale:1.2}} className='py-1'>
+                    <a href="https://github.com/soham-patil-05" target='blank'>
+                    <Github className='size-5 soham '/>
+                    </a>
+                  </motion.div>
+                  <motion.div whileHover={{scale:1.2}} className='py-1'>
+                    <a href="https://in.linkedin.com/in/soham-patil-27a9b2287" target='blank'>
+                    <Linkedin className='size-5 soham '/>
+                    </a>
+                  </motion.div>
+                  <motion.div whileHover={{scale:1.2}} className='py-1'>
+                    <a href="https://www.instagram.com/soham05___" target='blank'>
+                    <Instagram className='size-5 soham'/>
+                    </a>
+                  </motion.div>
+              
+                </div>
+                <div className='font-bold text-xl md:text-2xl cursor-default'>
+                  <span className='soham text-gray-50 hover:text-gray-800'>S</span>
+                  <span className='soham text-gray-100 hover:text-gray-800'>O</span>
+                  <span className='soham text-gray-200 hover:text-gray-700'>H</span>
+                  <span className='soham text-gray-300 hover:text-gray-600'>A</span>
+                  <span className='soham text-gray-300 hover:text-gray-500'>M&nbsp;</span>
+                  <span className='soham text-gray-400 hover:text-gray-400'>P</span>
+                  <span className='soham text-gray-500 hover:text-gray-300'>A</span>
+                  <span className='soham text-gray-600 hover:text-gray-200'>T</span>
+                  <span className='soham text-gray-700 hover:text-gray-100'>I</span>
+                  <span className='soham text-gray-800 hover:text-gray-50'>L</span>
+                </div>
+                <div className='soham text-xs md:text-sm font-semibold mt-2 bg-gradient-to-br from-gray-300 to-gray-600 bg-clip-text text-transparent'>
+                  "I focused on gathering quality hackathon data for Hack of Clans by developing a Python-based custom web scraper. Beyond data gathering, I spearheaded the core architectural design of the project and mapped out the comprehensive database schema. My primary role was to ensure our underlying data models and system architecture are highly scalable, well-structured, and capable of securely supporting all integrated features."
+                </div>
+              </div>
+
               <div className='relative max-w-md w-full font-poppins text-white  p-2 pl-14 rounded-lg'>
                 <div className='absolute top-0 left-0 mt-10 bg-gray-700 rounded-2xl p-2 mr-4 omkar'>
                   <motion.div 
@@ -990,9 +1026,10 @@ useGSAP(()=>{
                   <span className='omkar text-gray-900 hover:text-gray-50'>L</span> 
                 </motion.div>
                 <div className='omkar text-xs md:text-sm font-semibold mt-2 bg-gradient-to-br from-gray-300 to-gray-600 bg-clip-text text-transparent z-20'>
-                  "I designed the complete UI/UX of Hack of Clans in Figma, ensuring a seamless and intuitive user experience. I built the real-time chatting feature using Socket.io, allowing users to communicate instantly. I developed and integrated the backend for user authentication, team creation, and database handling. On the frontend, I connected APIs and maintained design consistency throughout the platform. I made sure every element functioned smoothly, from user login to team dashboards. My goal was to shape a platform that feels both powerful and user-friendly from the ground up."
+                  "I designed the complete UI/UX of Hack of Clans in Figma, ensuring a seamless and intuitive user experience. Off the canvas, I built the real-time chatting feature using Socket.io, allowing users to communicate instantly. On the frontend, I connected APIs and maintained design consistency throughout the platform. My goal was to shape a dynamic platform that feels both powerfully functional and exceptionally user-friendly from the ground up."
                 </div>
               </div>
+
               <div className='relative max-w-md w-full text-white p-2 pl-14'>
                 <div className='absolute top-0 left-0 mt-10 bg-gray-700 rounded-2xl p-2 mr-4 tanmay'>
                   <motion.div whileHover={{scale:1.2}} className='py-1'>
@@ -1029,44 +1066,10 @@ useGSAP(()=>{
                   <span className='tanmay text-gray-800 hover:text-gray-50'>E</span>
                 </div>
                 <div className='tanmay text-xs md:text-sm font-semibold mt-2 bg-gradient-to-br from-gray-300 to-gray-600 bg-clip-text text-transparent'>
-                  "I worked on building the frontend interface for Hack of Clans. I converted the Figma designs into responsive and interactive web components using modern React practices. I focused on ensuring a clean user flow, smooth animations, and visually consistent layouts across devices. I optimized user interactions, handled page transitions, and brought the UI to life. I collaborated closely with Omkar to align frontend behavior with backend functionality. My goal was to deliver an intuitive experience that makes users feel right at home from their first visit."
+                  "I worked on building the complete frontend interface for Hack of Clans. I converted the Figma designs into responsive and interactive web components utilizing modern React practices. I focused strongly on ensuring a clean user flow, smooth framer-motion animations, and visually consistent layouts across varying screen sizes. My goal was to deliver an incredibly intuitive frontend experience that immediately makes our users feel right at home."
                 </div>
               </div>
-              <div className='relative max-w-md w-full text-white p-2 pl-14 '>
-                <div className='absolute top-0 left-0 mt-10 bg-gray-700 rounded-2xl p-2 mr-4 soham'>
-                  <motion.div whileHover={{scale:1.2}} className='py-1'>
-                    <a href="https://github.com/soham-patil-05" target='blank'>
-                    <Github className='size-5 soham '/>
-                    </a>
-                  </motion.div>
-                  <motion.div whileHover={{scale:1.2}} className='py-1'>
-                    <a href="https://in.linkedin.com/in/soham-patil-27a9b2287" target='blank'>
-                    <Linkedin className='size-5 soham '/>
-                    </a>
-                  </motion.div>
-                  <motion.div whileHover={{scale:1.2}} className='py-1'>
-                    <a href="https://www.instagram.com/soham05_?igsh=MWRqems4ZThvZ2Y2Yw==" target='blank'>
-                    <Instagram className='size-5 soham'/>
-                    </a>
-                  </motion.div>
-              
-                </div>
-                <div className='font-bold text-xl md:text-2xl cursor-default'>
-                  <span className='soham text-gray-50 hover:text-gray-800'>S</span>
-                  <span className='soham text-gray-100 hover:text-gray-800'>O</span>
-                  <span className='soham text-gray-200 hover:text-gray-700'>H</span>
-                  <span className='soham text-gray-300 hover:text-gray-600'>A</span>
-                  <span className='soham text-gray-300 hover:text-gray-500'>M&nbsp;</span>
-                  <span className='soham text-gray-400 hover:text-gray-400'>P</span>
-                  <span className='soham text-gray-500 hover:text-gray-300'>A</span>
-                  <span className='soham text-gray-600 hover:text-gray-200'>T</span>
-                  <span className='soham text-gray-700 hover:text-gray-100'>I</span>
-                  <span className='soham text-gray-800 hover:text-gray-50'>L</span>
-                </div>
-                <div className='soham text-xs md:text-sm font-semibold mt-2 bg-gradient-to-br from-gray-300 to-gray-600 bg-clip-text text-transparent'>
-                  "I focused on gathering quality hackathon data for Hack of Clans. I developed a Python-based web scraper that fetches up-to-date hackathon listings from multiple trusted sources. I ensured the scraped data stays clean, accurate, and ready for display. I handled dynamic websites and implemented automated extraction workflows. My aim was to keep users updated with the latest hackathons without manual effort. By handling the backend logic for event sourcing, I helped enhance the platform’s core utility—bringing fresh opportunities straight to our users."
-                </div>
-              </div>
+
               <div className='relative max-w-md w-full text-white p-2 pl-14'>
                 <div className='absolute top-0 left-0 mt-10 bg-gray-700 rounded-2xl p-2 mr-4 pavi'>
                   <motion.div whileHover={{scale:1.2}} className='py-1'>
@@ -1093,7 +1096,7 @@ useGSAP(()=>{
                   <span className='pavi text-gray-800 hover:text-gray-50'>A</span>
                 </div>
                 <div className=' pavi text-xs md:text-sm font-semibold mt-2 bg-gradient-to-br from-gray-300 to-gray-600 bg-clip-text text-transparent'>
-                  "I developed the team logic for the backend of Hack of Clans. I implemented core functionality like creating teams, adding members, managing roles, and validating team data. I ensured the backend properly handles team-related actions, securely and efficiently. I focused on scalability and clean structure, enabling seamless integration with the frontend. My work ensured that users could easily form and manage their teams within the platform. I contributed to making team collaboration intuitive and reliable from the technical side."
+                  "I was responsible for developing the core backend logic for Hack of Clans. Utilizing Node.js and MongoDB, I implemented critical functionality such as secure user authentication, team creation, membership validation, and robust role management. My focus was on establishing clean code structure and reliable server-side processes, making certain the APIs scale effortlessly while perfectly interfacing with the collaborative features requested by the frontend team."
                 </div>
               </div>
             </div>
